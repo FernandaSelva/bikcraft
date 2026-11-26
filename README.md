@@ -4,6 +4,10 @@ Site institucional da Bikcraft, uma marca fictícia de bicicletas elétricas. O 
 
 **Demonstração:** [fernandaselva.github.io/bikcraft](https://fernandaselva.github.io/bikcraft/)
 
+## Prévia do site
+
+![Captura de tela da página inicial da Bikcraft](https://image.thum.io/get/width/1200/crop/800/https://fernandaselva.github.io/bikcraft/)
+
 ## Páginas e funcionalidades
 
 - **Início** (`index.html`): apresentação da marca, modelos em destaque, recursos das bicicletas, depoimento, parceiros e planos de seguro.
